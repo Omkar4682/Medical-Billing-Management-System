@@ -1,12 +1,11 @@
 # 💊 Medical Billing Management System.
 
 A desktop-based and web based Medical Billing Management System developed to simplify pharmacy operations such as medicine management, billing, sales, purchases, and invoice generation. The system helps medical store owners maintain medicine records, track inventory, and generate bills efficiently and Print them.
-
 ---
 
 # 📌 Project Overview
 
-The Medical Billing Management System is designed to automate the every Day activities of a medical store. It reduces manual work and provides an easy way to manage medicines, purchases, sales, and billing operations.
+The Medical Billing Management System is designed to automate the every Day activities of a medical store. It reduces manual work and provides an easy way to manage medicines, purchases, sales, and billing operations and Medical Overview.
 
 The system allows users to:
 
