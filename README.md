@@ -5,7 +5,7 @@ A desktop-based and web based Medical Billing Management System developed to sim
 
 # 📌 Project Overview
 
-The Medical Billing Management System is designed to automate the every Day activities of a medical store. It reduces manual work and provides an easy way to manage medicines, purchases, sales, and billing operations and Medical Overview.
+The Medical Billing Management System is designed to automate and solved the every Day activities of a medical store. It reduces manual work and provides an easy way to manage medicines, purchases, sales, and billing operations and Medical Overview.
 
 The system allows users to:
 
